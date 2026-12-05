@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Čeština na přijímačky</title>
+<style>
+@font-face{font-family:'LX';src:url(data:font/woff2;base64,__LX_latin_400__) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'LX';src:url(data:font/woff2;base64,__LX_ext_400__) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'LX';src:url(data:font/woff2;base64,__LX_latin_700__) format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'LX';src:url(data:font/woff2;base64,__LX_ext_700__) format('woff2');font-weight:700;font-display:swap;unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--ink:#16161d;--paper:#fff9ea;--yel:#ffd23f;--red:#ee4266;--blue:#2b59c3;--teal:#1fb5a3;--pur:#8f5bd6;--org:#ff8a3d;--grn:#1f9d55;--soft:#4a4a57}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'LX',system-ui,sans-serif;font-size:18px;line-height:1.75;color:var(--ink);
+  background-color:var(--paper);background-image:radial-gradient(rgba(22,22,29,.11) 1.3px,transparent 1.4px);background-size:16px 16px}
+a{color:var(--blue)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+header.top{background:var(--yel);border-bottom:4px solid var(--ink)}
+header.top .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:21px}
+.logo i{display:grid;place-items:center;width:46px;height:46px;background:var(--red);color:#fff;border:3px solid var(--ink);border-radius:50%;font-style:normal;box-shadow:3px 3px 0 var(--ink);transform:rotate(-8deg)}
+#crumbs{font-size:16px}#crumbs a{color:var(--ink)}
+main{padding:28px 0 50px}
+.panel{background:#fff;border:3px solid var(--ink);border-radius:6px;box-shadow:6px 6px 0 var(--ink);padding:22px 24px;margin-bottom:26px}
+.hero{position:relative;background:var(--blue);color:#fff;padding:28px 28px 30px;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);margin-bottom:30px;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(rgba(255,255,255,.18) 2px,transparent 2.4px) 0 0/14px 14px;pointer-events:none}
+.hero h1{margin:0 0 8px;padding-right:150px;font-size:clamp(28px,5vw,44px);line-height:1.2;text-shadow:3px 3px 0 var(--ink)}
+.hero p{margin:0;max-width:720px;position:relative;z-index:1}
+.hero .code{position:absolute;left:12px;bottom:6px;z-index:1;font-size:7px;line-height:1;font-weight:400;letter-spacing:.06em;color:#fff;opacity:.85}
+.pow{position:absolute;right:14px;top:10px;width:150px;height:150px;text-align:center;line-height:1.15;display:grid;place-items:center;background:var(--yel);color:var(--red);font-weight:700;font-size:16px;text-shadow:none;
+  clip-path:polygon(50% 0,61% 22%,85% 10%,78% 36%,100% 45%,80% 58%,92% 84%,66% 76%,55% 100%,44% 78%,18% 92%,24% 66%,0 55%,20% 42%,8% 16%,36% 24%);transform:rotate(10deg);z-index:1}
+@media(max-width:640px){.pow{display:none}.hero h1{padding-right:0}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.tile{display:flex;flex-direction:column;gap:6px;min-height:170px;padding:24px 18px 18px;border:3px solid var(--ink);border-radius:6px;box-shadow:6px 6px 0 var(--ink);text-decoration:none;color:var(--ink);background:#fff;transition:transform .12s,box-shadow .12s;position:relative}
+.tile:nth-child(odd){transform:rotate(-.6deg)}.tile:nth-child(even){transform:rotate(.6deg)}
+.tile:hover{transform:translate(-3px,-3px) rotate(0);box-shadow:9px 9px 0 var(--ink)}
+.tile b{font-size:21px;line-height:1.3}.tile small{font-size:15px;line-height:1.5;color:var(--soft)}
+.tile .tag{margin-top:auto;align-self:flex-start;font-size:14px;font-weight:700;border:2px solid var(--ink);padding:1px 10px;border-radius:20px;background:var(--yel)}
+.tile.cover{color:#fff}.tile.cover small{color:#fff}
+.tile.off{opacity:.6;box-shadow:3px 3px 0 var(--ink)}
+.tile .num{position:absolute;right:8px;top:5px;font-weight:700;font-size:7px;line-height:1.6;letter-spacing:.06em;background:var(--ink);color:#fff;padding:0 4px;border-radius:3px}
+.split{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+@media(min-width:980px){.split{grid-template-columns:minmax(0,1fr) 270px}.side{position:sticky;top:16px;align-self:start}}
+.side h3{margin:0 0 10px;font-size:18px}.side h3+nav{margin-bottom:22px}
+.sidenav{display:grid;gap:12px}
+.sidenav a{display:block;text-decoration:none;color:var(--ink);border:3px solid var(--ink);border-radius:14px;padding:10px 14px;box-shadow:4px 4px 0 var(--ink);background:#fff}
+.sidenav a.bub:after{content:none}.sidenav a.bub.red b:before{content:none}
+.sidenav a:hover,.sidenav a:focus-visible{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.sidenav b{display:block;font-size:16px}.sidenav small{display:block;font-size:14px;line-height:1.45;color:var(--soft)}
+.sidenav.tips a{background:var(--yel)}.sidenav.tips small{color:var(--ink)}
+.hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px 22px;margin-bottom:20px}
+.hub .bub{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);min-height:150px;transition:transform .12s,box-shadow .12s}
+.hub .bub:hover,.hub .bub:focus-visible{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.hub .bub h3{font-size:22px}.hub .bub p{color:var(--soft)}
+.hub .go{margin-top:auto;align-self:flex-start;font-weight:700;font-size:14px;border:2px solid var(--ink);padding:1px 10px;border-radius:20px;background:var(--yel)}
+.hub .bub.red h3:before{content:none}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.jump a{background:#fff;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:4px 14px;border-radius:30px;text-decoration:none;color:var(--ink);font-weight:700;font-size:16px}
+.jump a:hover{background:var(--yel)}
+h2.sec{display:inline-block;margin:0 0 18px;font-size:26px;background:var(--ink);color:#fff;padding:2px 16px;transform:rotate(-1.5deg);box-shadow:4px 4px 0 var(--red)}
+section.part{margin-bottom:40px;scroll-margin-top:20px}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+.bub{position:relative;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:16px 20px;box-shadow:5px 5px 0 var(--ink)}
+.bub h3{margin:0 0 6px;font-size:19px}
+.bub p{margin:0}
+.bub.blue{background:#e3ecff}.bub.red{background:#ffe3ea}.bub.yellow{background:#fff3b8}
+.bub.red h3:before{content:"POZOR! ";color:var(--red)}
+.bub:after{content:"";position:absolute;left:34px;bottom:-19px;width:26px;height:20px;background:inherit;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:skewX(35deg);clip-path:polygon(0 0,100% 0,100% 100%)}
+mark{background:var(--yel);padding:0 4px;border-radius:3px}
+.letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-bottom:24px}
+.letter{background:#fff;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:10px 14px;border-radius:6px}
+.letter b{display:inline-grid;place-items:center;width:42px;height:42px;background:var(--red);color:#fff;border:3px solid var(--ink);border-radius:50%;font-size:22px;margin-bottom:4px}
+.letter p{margin:0;font-size:16px;line-height:1.6}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{border:2px solid var(--ink);padding:6px 10px;text-align:left}th{background:var(--yel)}
+.scroll{overflow-x:auto}
+.tabs{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{border:3px solid var(--ink);background:#fff;padding:6px 16px;border-radius:6px;cursor:pointer;font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+.tabs button[aria-selected=true]{background:var(--blue);color:#fff}
+.picker{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.picker button{border:2px solid var(--ink);background:#fff;border-radius:20px;padding:2px 12px;cursor:pointer;font-size:15px}.picker button[aria-pressed=true]{background:var(--yel);font-weight:700;box-shadow:2px 2px 0 var(--ink)}.picker button.done{border-color:var(--grn);color:var(--grn)}
+.pdflist{columns:2 280px;column-gap:24px;margin:0;padding-left:0;list-style:none}.pdflist li{break-inside:avoid;margin-bottom:6px}
+.task{background:var(--yel);border:3px solid var(--ink);padding:8px 14px;border-radius:6px;display:inline-block;margin:0 0 14px;font-weight:700}
+.sheet{background:#fff;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:20px 22px;line-height:2.6}
+.sheet h3{margin:0 0 6px;line-height:1.4}
+.sent{margin:0 0 4px;padding-left:2.2em;text-indent:-2.2em}.sent .n{display:inline-block;width:2.2em;text-indent:0;font-weight:700;color:var(--blue)}
+.gap{display:inline-flex;gap:3px;vertical-align:middle;padding:2px;border:2px dashed #9a9aa8;border-radius:8px;margin:0 2px;position:relative;line-height:1.3;text-indent:0}
+.gap button{min-width:36px;padding:2px 7px;border:2px solid var(--ink);background:#fff;border-radius:6px;cursor:pointer;font-weight:700}
+.gap button[aria-pressed=true]{background:var(--blue);color:#fff}
+.gap.right{border:3px solid var(--grn);background:#d9f5e3}.gap.right button[aria-pressed=true]{background:var(--grn)}
+.gap.wrong{border:3px solid var(--red);background:#ffe0e6}.gap.wrong button[aria-pressed=true]{background:var(--red)}
+.gap sup{position:absolute;top:-14px;right:-10px;background:var(--red);color:#fff;border:2px solid var(--ink);border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:13px;line-height:1}
+.gap .ok{display:none;font-weight:700;color:var(--grn);padding:0 4px}
+.gap.wrong .ok{display:inline}
+.w{cursor:pointer;border-radius:4px;padding:1px 2px}
+.w:hover{background:#eef}
+.w.on{background:var(--yel);outline:2px solid var(--ink)}
+.w.hit{background:#d9f5e3;outline:2px solid var(--grn)}
+.w.miss{background:#ffe0e6;outline:2px solid var(--red)}
+.w.false{text-decoration:line-through;text-decoration-color:var(--org);background:#fff0e0}
+.fix{font-weight:700;color:var(--grn);margin-left:4px}
+.k-title{display:block;margin:14px 0 2px;font-weight:700;color:var(--blue)}
+.bar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.btn{border:3px solid var(--ink);background:var(--red);color:#fff;font-weight:700;padding:8px 20px;border-radius:8px;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink)}
+.score{font-weight:700;font-size:20px}
+.rozbor h3{margin-top:0}.rozbor h4{margin:18px 0 8px;font-size:17px}
+.skills{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.skills li{display:grid;grid-template-columns:minmax(0,1fr) 120px 54px;gap:10px;align-items:center}
+.skills .meter{height:14px;border:2px solid var(--ink);border-radius:8px;background:#ffe0e6;overflow:hidden}.skills .meter i{display:block;height:100%;background:var(--grn)}
+.skills .n{font-weight:700;text-align:right;white-space:nowrap}
+.skills li.bad b{color:var(--red)}.skills li.mid b{color:#b85500}
+.recs{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}.recs .btn{font-size:15px;text-decoration:none}
+.verdict{border-left:6px solid var(--yel);padding:6px 12px;background:#fff9ea;margin:12px 0}
+@media(max-width:600px){.skills li{grid-template-columns:minmax(0,1fr) 70px 46px}}
+.fb{margin-top:18px}
+.fb:empty{display:none}
+.fb .panel h3{margin-top:0}
+.fb li{margin-bottom:8px}
+.ch{display:inline-block;background:var(--red);color:#fff;font-size:13px;font-weight:700;padding:0 8px;border:2px solid var(--ink);border-radius:4px;transform:rotate(-3deg)}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.dl a{display:flex;align-items:center;gap:14px;background:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:14px 16px;border-radius:6px;text-decoration:none;color:var(--ink)}
+.dl a:hover{background:#fff3b8}
+.dl .ic{flex:none;width:54px;height:60px;display:grid;place-items:center;background:var(--red);color:#fff;font-weight:700;border:3px solid var(--ink);border-radius:4px 14px 4px 4px;font-size:15px}
+.dl b{display:block;line-height:1.4}.dl span{font-size:15px;color:var(--soft)}
+.links{display:grid;gap:14px}
+.links a{display:flex;gap:14px;align-items:flex-start;background:#fff;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:12px 16px;border-radius:6px;text-decoration:none;color:var(--ink)}
+.links a:hover{background:#e3ecff}
+.links .ic{flex:none;width:40px;height:40px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:50%;color:#fff;font-weight:700;font-size:14px}
+.links b{display:block;line-height:1.4}.links span{font-size:15px;color:var(--soft)}
+.note{font-size:16px;color:var(--soft)}
+footer{border-top:4px solid var(--ink);background:var(--ink);color:#fff;padding:20px 0 30px;font-size:15px}
+@media (prefers-reduced-motion:reduce){.tile,.tile:hover{transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:560px){body{font-size:17px}.panel,.sheet{padding:16px}}
+.infog{margin:0 auto 24px;max-width:640px;text-align:center}.infog img{width:100%;height:auto;border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);background:#fff}
+.picker .grp{flex-basis:100%;font-size:13px;font-weight:700;letter-spacing:.03em;margin:6px 0 0;color:var(--soft)}.picker .grp:first-child{margin-top:0}h4.grp{margin:12px 0 4px;font-size:14px;color:var(--soft)}
+figure.comic{margin:0;align-self:start}figure.comic img{display:block;width:100%;height:auto;border:3px solid var(--ink);border-radius:10px;box-shadow:6px 6px 0 var(--ink);background:#fff}figure.comic.wide{max-width:760px;margin:0 auto 20px}.vyboxes{grid-template-columns:1fr}.vyboxes>.bub{max-width:760px;width:100%;justify-self:center;box-sizing:border-box}.vyboxes figure.comic{grid-column:1/-1;max-width:760px;width:100%;justify-self:center}
+.pairs{max-width:900px;margin:0 auto 24px;background:#fff;border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);padding:22px 24px}
+.pairs h3{margin:0 0 6px;font-size:28px}.pairs-lead{margin:0 0 12px;font-size:18px}
+.pairs-legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:16px;font-size:16px;color:var(--soft)}
+.pairs-legend span{display:inline-grid;place-items:center;width:30px;height:30px;border:2px solid var(--ink);border-radius:8px;color:#fff;font-weight:700;font-size:18px}
+.pairs-legend .py{background:var(--blue)}.pairs-legend .pi{background:var(--red);margin-left:12px}
+.pairs-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:12px 22px}
+.pairs-list li{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:6px}
+.pairs-list .w{display:flex;flex-direction:column;justify-content:center;padding:8px 12px;border:2px solid var(--ink);border-radius:10px;min-width:0}
+.pairs-list .w b{font-size:22px;line-height:1.2}.pairs-list .w small{font-size:15px;line-height:1.3;color:var(--soft)}
+.pairs-list .y{background:#e7eefc}.pairs-list .y b{color:var(--blue)}.pairs-list .i{background:#fde7ec}.pairs-list .i b{color:#c8234a}
+.pairs-list .x{align-self:center;font-size:22px;font-weight:700;color:var(--ink)}
+@media(max-width:520px){.pairs{padding:16px}.pairs-list{grid-template-columns:1fr}.pairs-list .w b{font-size:20px}}
+.pairs-list button.w{font:inherit;text-align:left;cursor:pointer;color:inherit;transition:transform .1s}
+.pairs-list button.w:hover{transform:translateY(-2px)}.pairs-list button.w:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.pairs-list button.w[aria-expanded="true"]{box-shadow:3px 3px 0 var(--ink)}
+.expop{position:absolute;z-index:50;background:#fff;border:2px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--ink);padding:12px 40px 12px 14px;font-size:17px;line-height:1.45}
+.expop.y{border-top:6px solid var(--blue)}.expop.i{border-top:6px solid #c8234a}
+.expop-w{display:block;font-size:20px;margin-bottom:4px}.expop.y .expop-w,.expop.y li b{color:var(--blue)}.expop.i .expop-w,.expop.i li b{color:#c8234a}
+.expop ul{margin:0;padding-left:20px}.expop li{margin:3px 0}
+.expop-x{position:absolute;top:6px;right:6px;width:30px;height:30px;border:2px solid var(--ink);border-radius:8px;background:#fff;font:700 18px/1 inherit;cursor:pointer}
+.has-rec{position:relative}
+.rec{position:absolute;top:-16px;right:-14px;z-index:2;transform:rotate(9deg);background:#e8344e;color:#fff;font-weight:700;font-size:15px;line-height:1;padding:7px 12px 8px;border:3px solid var(--ink);border-radius:10px;box-shadow:3px 3px 0 var(--ink);white-space:nowrap;pointer-events:none;letter-spacing:.2px}
+.sidenav .rec{font-size:13px;padding:5px 9px 6px;top:-13px;right:-10px}
+.has-rec h3,.sidenav .has-rec b{padding-right:96px}
+@media(max-width:520px){.rec{right:-6px}}
+.evalb{display:flex;gap:18px;align-items:center;border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);padding:18px 22px;margin-bottom:22px}
+.evalb h3{margin:0 0 4px;font-size:24px}.evalb p{margin:0;font-size:17px}.evalb .recs{margin-top:10px}
+.ev-score{flex:0 0 auto;display:grid;place-items:center;width:104px;height:104px;border:3px solid var(--ink);border-radius:50%;background:#fff;text-align:center;line-height:1.1}
+.ev-score b{font-size:28px}.ev-score small{font-size:14px;color:var(--soft)}
+.ev-g{background:#d9f5e3}.ev-y{background:#fff3c4}.ev-o{background:#ffe1c7}.ev-r{background:#ffd9df}
+.focus{background:#fff3c4;border:3px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--ink);padding:14px 18px;margin:8px 0 18px}
+.focus-h{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:19px;padding:4px 12px;border-radius:8px;transform:rotate(-1.5deg);margin-bottom:8px}
+.focus ol{margin:0;padding-left:24px;font-size:19px}.focus li{margin:8px 0}.focus li b{font-size:20px}
+.focus-n{display:inline-block;margin-left:6px;background:#e8344e;color:#fff;font-weight:700;font-size:14px;padding:2px 9px;border-radius:12px;vertical-align:2px}
+@media(max-width:520px){.evalb{flex-direction:column;align-items:flex-start}.ev-score{width:84px;height:84px}.ev-score b{font-size:23px}}
+.cer-types{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:0 0 22px}
+.cer-types div{background:#fff;border:3px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--ink);padding:12px 14px}.cer-types b{display:block;font-size:17px}.cer-types small{color:var(--soft);font-size:14px}
+.cer-item{background:#fff;border:3px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--ink);padding:16px 18px;margin-bottom:20px}
+.cer-item h3{margin:0 0 12px;font-size:18px;display:flex;gap:10px;align-items:flex-start}
+.qn{flex:0 0 auto;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-size:16px}
+.cer-opts{display:grid;gap:8px}
+.cer-opts button{display:flex;gap:12px;align-items:center;text-align:left;font:inherit;font-size:17px;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:8px 12px;cursor:pointer;color:var(--ink)}
+.cer-opts .L{flex:0 0 auto;display:inline-grid;place-items:center;width:28px;height:28px;border:2px solid var(--ink);border-radius:50%;font-weight:700}
+.cer-opts button[aria-checked="true"]{background:#e7eefc}.cer-opts button[aria-checked="true"] .L{background:var(--ink);color:#fff}
+.cer-opts button.good{background:#d9f5e3;border-color:#1a7f43}.cer-opts button.bad{background:#ffd9df;border-color:#c8234a}
+.cer-an{width:100%;border-collapse:collapse;font-size:17px}.cer-an th{text-align:left;font-size:14px;color:var(--soft);padding:4px 6px}.cer-an td{border-top:2px solid #e4e4ea;padding:6px}
+.cer-an .num{font-weight:700;white-space:nowrap;width:40px}.cer-an td:nth-child(3),.cer-an td:nth-child(4){width:52px;text-align:center}
+.cer-an button{width:40px;height:36px;font:inherit;font-weight:700;border:2px solid var(--ink);border-radius:8px;background:#fff;cursor:pointer}
+.cer-an button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.cer-an tr.good td{background:#e7f8ee}.cer-an tr.bad td{background:#ffe4e8}
+.cer-text{font-size:18px;line-height:2;margin:0}
+.cw{cursor:pointer;border-radius:5px;padding:1px 2px}.cw:hover{background:#fff3c4}.cw:focus-visible{outline:2px solid var(--ink)}
+.cw[aria-pressed="true"]{text-decoration:line-through 2px var(--red);background:#ffe4e8}
+.cw.hit{background:#d9f5e3;text-decoration:line-through 2px #1a7f43}.cw.miss{background:#ffd9df;box-shadow:inset 0 -3px 0 #c8234a}.cw.false{background:#ffe1c7;text-decoration:line-through 2px #b85500}
+.cer-why{margin-top:12px;border-left:6px solid var(--yel);background:#fff9ea;padding:8px 12px;font-size:16px}
+@media(max-width:520px){.cer-an .num{width:30px}.cer-opts button{font-size:16px}}
+.cer-card{position:relative;display:block;text-decoration:none;color:#fff;background:#e8344e;border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);padding:20px 24px;margin:0 0 26px;transition:transform .12s,box-shadow .12s}
+.cer-card:hover,.cer-card:focus-visible{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+.cer-card b{display:block;font-size:26px;margin:4px 0 6px;padding-right:110px}.cer-card small{display:block;font-size:17px;max-width:760px;margin-bottom:12px}
+.cer-card-k{display:inline-block;background:#fff;color:var(--ink);font-weight:700;font-size:13px;padding:2px 10px;border:2px solid var(--ink);border-radius:20px}
+.cer-card .tag{display:inline-block;background:var(--yel);color:var(--ink);font-weight:700;font-size:14px;border:2px solid var(--ink);border-radius:20px;padding:2px 12px}
+.cer-card .rec{background:var(--yel);color:var(--ink)}
+@media(max-width:520px){.cer-card b{font-size:22px;padding-right:0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="#home"><i>ČJ</i>Čeština na přijímačky</a><nav id="crumbs" aria-label="Kde jsem"></nav></div></header>
+<main class="wrap" id="app"></main>
+<footer><div class="wrap">Procvičování k checklistu CERMAT z češtiny · Kód u tématu (třeba PRA-01) odpovídá řádku ve tvém checklistu. · © 2026 Jan Čermák</div></footer>
+<script>
+{
+const DATA=__DATA__;
+const AREAS=[
+ {id:'pravopis',name:'Pravopis',desc:'Vyjmenovaná slova, koncovky, shoda, předpony, velká písmena, čárky',color:'#2b59c3',on:true},
+ {id:'mluvnice',name:'Mluvnice',desc:'Slovní druhy, tvary slov, větné členy, souvětí',color:'#1fb5a3'},
+ {id:'sloh',name:'Sloh a komunikace',desc:'Funkční styly, slohové útvary, stavba textu',color:'#8f5bd6'},
+ {id:'text',name:'Práce s textem',desc:'Vyplývá × nevyplývá, hlavní myšlenka',color:'#ff8a3d'},
+ {id:'literatura',name:'Literatura',desc:'Literární pojmy, žánry, umělecké prostředky',color:'#ee4266'},
+ {id:'test',name:'Test CERMAT',desc:'Záznamový arch, čas, strategie',color:'#16161d'}
+];
+const VS=[['B','být, bydlit, obyvatel, byt, příbytek, nábytek, dobytek, obyčej, bystrý, bylina, kobyla, býk, Přibyslav'],['L','slyšet, mlýn, blýskat se, polykat, plynout, plýtvat, vzlykat, lysý, lýko, lýtko, lyže, pelyněk, plyš'],['M','my, mýt, myslit, mýlit se, hmyz, myš, hlemýžď, mýtit, zamykat, smýkat, dmýchat, chmýří, nachomýtnout se, Litomyšl'],['P','pýcha, pytel, pysk, netopýr, slepýš, pyl, kopyto, klopýtat, třpytit se, zpytovat, pykat, pýr, pýřit se, čepýřit se'],['S','syn, sytý, sýr, syrový, sychravý, usychat, sýkora, sýček, sysel, syčet, sypat'],['V','vy, vysoký, výt, výskat, zvykat, žvýkat, vydra, výr, vyžle, povyk, výheň + předpona vy-/vý-'],['Z','brzy, jazyk, nazývat, Ruzyně']];
+const PAIRS=[['být (existovat)','bít (tlouct)'],['dobýt (zmocnit se)','dobít (baterku)'],['mýt (umývat)','mít (vlastnit)'],['my (zájmeno)','mi (= mně)'],['výr (pták)','vír (na vodě)'],['vysel (obilí)','visel (na zdi)'],['pykat (nést trest)','pikat (na schovávanou)'],['slepýš (ještěrka)','slepíš (slepit)'],['sýrový (ze sýra)','sírový (ze síry)'],['výška (nadmořská)','vížka (malá věž)']];
+const PAIR_EX={
+'být':['Chtěl bych <b>být</b> lékařem.','Dnes tu nemohu <b>být</b>, mám trénink.'],
+'bít':['Na věži začaly <b>bít</b> zvony.','Srdce mu začalo rychle <b>bít</b>.'],
+'dobýt':['Vojsko se snažilo <b>dobýt</b> hrad.','Horolezci chtěli <b>dobýt</b> vrchol hory.'],
+'dobít':['Musím si <b>dobít</b> mobil.','Baterku v autě bylo nutné <b>dobít</b>.'],
+'mýt':['Po obědě musíme <b>mýt</b> nádobí.','Před jídlem si máš <b>mýt</b> ruce.'],
+'mít':['Chtěl bych <b>mít</b> psa.','Zítra budeme <b>mít</b> test z češtiny.'],
+'my':['<b>My</b> jsme už hotovi.','Na výlet pojedeme <b>my</b> dva.'],
+'mi':['Podej <b>mi</b> prosím sešit.','Babička <b>mi</b> poslala dopis.'],
+'výr':['V lese v noci houkal <b>výr</b>.','<b>Výr</b> je naše největší sova.'],
+'vír':['Loďku zachytil <b>vír</b> v řece.','Pod jezem se točil nebezpečný <b>vír</b>.'],
+'vysel':['Sedlák <b>vysel</b> na poli obilí.','Na jaře děda <b>vysel</b> mrkev.'],
+'visel':['Na zdi <b>visel</b> obraz.','Kabát <b>visel</b> na věšáku.'],
+'pykat':['Za svou chybu bude muset <b>pykat</b>.','Zloděj za krádež <b>pykal</b> ve vězení.'],
+'pikat':['Při schovávané dnes bude <b>pikat</b> Tonda.','Kdo <b>piká</b>, musí najít ostatní.'],
+'slepýš':['Na pěšině se vyhříval <b>slepýš</b>.','<b>Slepýš</b> není had, ale beznohá ještěrka.'],
+'slepíš':['Když <b>slepíš</b> roztrženou stránku, bude jako nová.','<b>Slepíš</b> mi ten rozbitý hrnek?'],
+'sýrový':['K svačině jsem měl <b>sýrový</b> chlebíček.','Maminka upekla <b>sýrový</b> koláč.'],
+'sírový':['Kolem sopky byl cítit <b>sírový</b> zápach.','V laboratoři nám ukázali <b>sírový</b> prášek.'],
+'výška':['Sněžka má nadmořskou <b>výšku</b> 1603 metrů.','Letadlo rychle nabíralo <b>výšku</b>.'],
+'vížka':['Na střeše kaple je malá <b>vížka</b>.','Na rohu zámku stojí hodinová <b>vížka</b>.']};
+(function(){
+  let pop=null,src=null;
+  function close(){if(!pop)return;pop.remove();pop=null;if(src){src.setAttribute('aria-expanded','false');src.focus();src=null}}
+  function open(btn){
+    close();const w=btn.dataset.ex,ex=PAIR_EX[w];if(!ex)return;
+    src=btn;btn.setAttribute('aria-expanded','true');
+    pop=document.createElement('div');pop.className='expop '+(btn.classList.contains('y')?'y':'i');
+    pop.setAttribute('role','dialog');pop.setAttribute('aria-label','Příklady vět: '+w);
+    pop.innerHTML=`<button type="button" class="expop-x" aria-label="Zavřít">×</button><b class="expop-w">${esc(w)}</b><ul>${ex.map(s=>`<li>${s}</li>`).join('')}</ul>`;
+    document.body.appendChild(pop);
+    const r=btn.getBoundingClientRect(),pw=Math.min(340,window.innerWidth-16);
+    pop.style.width=pw+'px';
+    let left=r.left+window.scrollX;left=Math.max(8+window.scrollX,Math.min(left,window.scrollX+window.innerWidth-pw-8));
+    pop.style.left=left+'px';pop.style.top=(r.bottom+window.scrollY+6)+'px';
+    pop.querySelector('.expop-x').focus();
+  }
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('.pairs-list button[data-ex]');
+    if(b){if(src===b){close()}else open(b);return}
+    if(e.target.closest('.expop-x')){close();return}
+    if(pop&&!e.target.closest('.expop'))close();
+  });
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+  window.addEventListener('hashchange',()=>{if(pop){pop.remove();pop=null;src=null}});
+  window.addEventListener('resize',()=>{if(pop){pop.remove();pop=null;src=null}});
+})();
+const PRA01_BOXES=[['Slova příbuzná','Y píšeme i ve slovech, která mají <b>stejný kořen a souvisejí významem</b>: <i>být → bydliště, obyvatel</i>; <i>mýt → umyvadlo, mýdlo</i>. Stejná písmena nestačí, musí sedět i význam: <i>mlít</i> s <i>mlýnem</i> mezi příbuzná nepočítáme, proto í.','blue'],['Předpona vy-/vý-','Předpona <b>vy-/vý-</b> má vždy y (<i>vyběhnout, výlet</i>). Kořen <b>vi-</b> má i, protože nejde o předponu. Pozor na chytáky: <i>vidět, viset, vinout, vítězit, víno, vítr</i>. Ve slově <i>vyviklat</i> je obojí: předpona <b>vy-</b> + kořen <b>vikl-</b>.','yellow']];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const app=document.getElementById('app'),crumbs=document.getElementById('crumbs');
+const T=c=>DATA.find(t=>t.code===c);
+const lab=o=>o==='bez'?'bez':o;
+
+function home(){
+  crumbs.innerHTML='';
+  return `<div class="hero"><div class="pow" aria-hidden="true">JDEME<br>NA TO!</div><h1>Co dnes procvičíš?</h1><p>Vyber oblast. U každého tématu najdeš výklad, procvičování ve dvou úrovních, pracovní listy k vytištění a odkazy na další cvičení.</p></div>
+  <div class="tiles">${AREAS.map(a=>`<a class="tile cover${a.on?'':' off'}" style="background:${a.color}" href="#${a.id}"><b>${a.name}</b><small>${a.desc}</small><span class="tag" style="color:var(--ink)">${a.tag||(a.on?'10 témat':'Připravujeme')}</span></a>`).join('')}</div>`;
+}
+function pravopis(){
+  crumbs.innerHTML='› <a href="#pravopis">Pravopis</a>';
+  return `<div class="hero"><div class="pow" aria-hidden="true">10<br>TÉMAT</div><h1>Pravopis</h1><p>Deset témat podle tvého checklistu. Začni tím, které máš v checklistu červeně nebo oranžově.</p></div>
+  <a class="cer-card has-rec" href="#pravopis-prijimacky">${REC}<span class="cer-card-k">Jako u přijímaček</span><b>Přijímací zkoušky – pravopis</b><small>Úlohy ve stejné podobě jako v testu CERMAT: vyber větu s chybou, vyber větu bez chyby, ANO/NE a oprava textu. ${CER.length} sad, z toho ${CER.filter(s=>s.grp==='Cvičné testy').length} cvičné testy.</small><span class="tag">Otevřít</span></a>
+  <h2 class="sec">Témata</h2>
+  <div class="tiles">${DATA.map(t=>`<a class="tile" href="#${t.code}"><span class="num">${t.code}</span><b>${esc(t.title)}</b><small>${esc(t.sub)}</small><span class="tag">Otevřít</span></a>`).join('')}</div>`;
+}
+function soon(h){crumbs.innerHTML='';return `<div class="hero"><h1>Připravujeme</h1><p>Tahle oblast se teprve chystá. Zatím zkus <a style="color:#fff" href="#pravopis">pravopis</a>.</p></div>`}
+
+function gapHTML(id,g){
+  return `<span class="gap" data-id="${id}">${g.o.map(o=>`<button type="button" aria-pressed="false" data-v="${esc(o)}" aria-label="možnost ${esc(lab(o))}">${esc(lab(o))}</button>`).join('')}<span class="ok"></span></span>`;
+}
+let KEY={},cur=null,level=1,setIdx=0;const DONE={};
+function renderSeq(seq,prefix,start){
+  let k=start;return [seq.map(x=>{if(x[0]==='t')return esc(x[1]);const id=prefix+(k++);KEY[id]=x[1];return gapHTML(id,x[1])}).join(''),k];
+}
+function renderKor(seq,prefix,start){
+  let k=start;
+  return [seq.map(x=>{
+    if(x[0]==='t')return x[1].split(/(\s+)/).map(w=>/^\s*$/.test(w)?w:`<span class="w" role="button" tabindex="0">${esc(w)}</span>`).join('');
+    const id=prefix+(k++);KEY[id]=x[1];return `<span class="w" role="button" tabindex="0" data-k="${id}">${esc(x[1].w)}</span>`;
+  }).join(''),k];
+}
+function exHTML(t,l){
+  KEY={};let h='',k=0;
+  if(t.korektura&&t.sets){
+    const st=t.sets[l][setIdx];
+    if(l===1)st.seqs.forEach((s,i)=>{const r=renderKor(s,'k',k);k=r[1];h+=`<p class="sent"><span class="n">${i+1}.</span>${r[0]}</p>`});
+    else{const r=renderKor(st.seqs[0],'k',0);h=`<h3>${esc(st.name)}</h3><p style="margin:0">${r[0]}</p>`;}
+  }else if(t.korektura){
+    if(l===1)t.l1k.forEach((s,i)=>{const r=renderKor(s,'k',k);k=r[1];h+=`<p class="sent"><span class="n">${i+1}.</span>${r[0]}</p>`});
+    else t.l2k.forEach(p=>{const r=renderKor(p[1],'k',k);k=r[1];h+=`<span class="k-title">${esc(p[0])}</span><p style="margin:0 0 8px">${r[0]}</p>`});
+  }else if(t.sets){
+    const st=t.sets[l][setIdx];
+    if(st.seqs.length>1)st.seqs.forEach((s,i)=>{const r=renderSeq(s,'g',k);k=r[1];h+=`<p class="sent"><span class="n">${i+1}.</span>${r[0]}</p>`});
+    else h=`<h3>${esc(st.name)}</h3><p style="margin:0">${renderSeq(st.seqs[0],'g',0)[0]}</p>`;
+  }else if(l===1){
+    t.l1.forEach((s,i)=>{const r=renderSeq(s,'g',k);k=r[1];h+=`<p class="sent"><span class="n">${i+1}.</span>${r[0]}</p>`});
+  }else{
+    h=`<h3>${esc(t.l2title)}</h3><p style="margin:0">${renderSeq(t.l2,'g',0)[0]}</p>`;
+  }
+  return h;
+}
+const REC='<span class="rec">Doporučujeme!</span>';
+const SECS=[['vyklad','Výklad'],['cviceni','Procvičování'],['pdf','Pracovní listy PDF'],['online','Online cvičení'],['videa','Videa']];
+function topic(c,sec){
+  const t=T(c);cur=t;level=1;setIdx=0;
+  const S=!!t.sets, lab1=S?`Úroveň 1 – základní (${t.sets['1'].length} cvičení)`:`Úroveň 1 – základní (${t.n1})`, lab2=S?`Úroveň 2 – pokročilá (${t.sets['2'].length} cvičení)`:`Úroveň 2 – pokročilá (${t.n2})`;
+  const NS=S?Object.values(t.sets).reduce((a,x)=>a+x.length,0):0, NMIX=S?Object.values(t.sets).flat().filter(x=>x.plain).length:0;
+  const secName=sec?SECS.find(x=>x[0]===sec)[1]:'';
+  crumbs.innerHTML='› <a href="#pravopis">Pravopis</a> › '+(sec?`<a href="#${c}">${esc(c)}</a> › ${secName}`:esc(c));
+  const back=`<p style="margin:0 0 22px"><a class="btn ghost" style="text-decoration:none" href="#${c}">← Zpět na úvodní stránku</a></p>`;
+  const nPdf=S?Object.values(t.sets).reduce((a,x)=>a+x.length,0):2;
+  const hero=`<div class="hero"><span class="code">${t.code}</span>${sec?'':`<div class="pow" aria-hidden="true">${S?NS:t.n1+t.n2}<br>${S?'CVIČENÍ':'ÚLOH'}</div>`}<h1>${esc(t.title)}${sec?` <span style="font-size:.6em;opacity:.9">· ${secName}</span>`:''}</h1>${sec?'':`<p>${t.lead}</p>`}</div>`;
+  {
+    var vykDesc=t.vyklad_img?'Přehledná infografika: postup ve 3 krocích, tabulka rodů a vzorů a nejčastější chytáky.':t.vyklad==='VS'?'Všechny řady vyjmenovaných slov, slova příbuzná, předpona vy-/vý- a stejně znějící dvojice.':'Pravidla s příklady: '+t.vyklad.map(b=>b[0]).join(', ')+'.';
+    var cards=[
+      ['vyklad','blue',vykDesc],
+      ['cviceni','yellow',S?`Cvičení s okamžitou kontrolou a rozborem chyb. Úroveň 1: ${t.sets['1'].length} cvičení, úroveň 2: ${t.sets['2'].length} cvičení.${NMIX?` Z toho ${NMIX} smíšených cvičení, kde se všechno míchá.`:''}`:'Cvičení s okamžitou kontrolou ve dvou úrovních.'],
+      ['pdf','',`${nPdf} pracovních listů k vytištění. Každý má zadání a na druhé straně kontrolu.`],
+      ['online','',`${t.online.length} odkazů na další cvičení na jiných webech.`]];
+    if(t.videos.length)cards.push(['videa','red',`${t.videos.length} ${t.videos.length<5?'videa':'videí'} s vysvětlením látky.`]);
+    var CARDS=cards;
+  }
+  if(!sec){const cards=CARDS;
+    return hero+`<h2 class="sec">Co tu najdeš</h2><div class="hub">${cards.map(k=>`<a class="bub ${k[1]}${k[0]==='cviceni'?' has-rec':''}" href="#${c}-${k[0]}">${k[0]==='cviceni'?REC:''}<h3>${SECS.find(x=>x[0]===k[0])[1]}</h3><p>${k[2]}</p><span class="go">Otevřít →</span></a>`).join('')}</div>`;
+  }
+  let body='';
+  if(sec==='vyklad'){
+    body=t.vyklad_img?`<figure class="infog"><img src="${t.vyklad_img}" alt="Infografika Koncovky podstatných jmen – i, nebo y? 1. Postup ve 3 krocích: urči rod (ten, ta, to), u rodu mužského nezapomeň na životnost; urči vzor pomocí 2. pádu (peníz – bez peníze – vzor stroj); dosaď vzor místo slova (s penězi – se stroji – i). 2. Přehled rodů a vzorů: mužský životný – tvrdé pán, předseda, měkké muž, soudce; mužský neživotný – hrad, stroj; ženský – žena, měkké růže, píseň, kost; střední – město, měkké moře, kuře, stavení. Tvrdé vzory mají y, měkké i. Výjimka: ti páni, ti kosi – i. 3. Pozor na chytáky: v lesích, s penězi (stroj), s Francouzi (muž), se Španěly (pán), s Italy (pán)."></figure>`
+   :t.vyklad==='VS'
+   ?`<div class="letters">${VS.map(v=>`<div class="letter"><b>${v[0]}</b><p>${esc(v[1])}</p></div>`).join('')}</div>
+     <div class="boxes vyboxes" style="margin-bottom:30px">${PRA01_BOXES.map((b,i)=>i===1&&t.img_vy?`<figure class="comic"><img src="${t.img_vy}" alt="Předpona vy-/vý- × kořen vi-. Předpona vy-/vý- má vždy y: vyběhnout, výlet, vyskočit, výborný. Pozor, chytáky: kořen vi- není předpona, píšeme i: vidět, viset, vinout, vítězit, víno, vítr. Obojí v jednom slově: vyviklat (předpona vy- + kořen vikl-). Tip: zkus slovo bez vy-; zbude-li smysluplné slovo (vyběhnout → běhnout), je to předpona."></figure>`:`<div class="bub ${b[2]}"><h3>${b[0]}</h3><p>${b[1]}</p></div>`).join('')}</div>
+     ${t.img_pairs?`<section class="pairs" aria-labelledby="pairs-h"><h3 id="pairs-h">Stejně znějící dvojice</h3><p class="pairs-lead">Zní stejně, ale znamenají něco jiného. Zeptej se: <b>Co to slovo ve větě znamená?</b> Klikni na slovo a uvidíš příklady vět.</p><div class="pairs-legend"><span class="py">Y</span> s tvrdým y <span class="pi">I</span> s měkkým i</div><ul class="pairs-list">${PAIRS.map(p=>{const s=x=>{const m=x.match(/^(.*?)\s*\((.*)\)$/);return m?[m[1],m[2]]:[x,'']};const [a1,b1]=s(p[0]),[a2,b2]=s(p[1]);return `<li><button type="button" class="w y" data-ex="${esc(a1)}" aria-haspopup="dialog"><b>${esc(a1)}</b><small>${esc(b1)}</small></button><span class="x" aria-hidden="true">×</span><button type="button" class="w i" data-ex="${esc(a2)}" aria-haspopup="dialog"><b>${esc(a2)}</b><small>${esc(b2)}</small></button></li>`}).join('')}</ul></section>`:`<div class="bub red"><h3>Stejně znějící dvojice</h3><div class="scroll"><table><thead><tr><th>s y / ý</th><th>s i / í</th></tr></thead><tbody>${PAIRS.map(p=>`<tr><td>${esc(p[0])}</td><td>${esc(p[1])}</td></tr>`).join('')}</tbody></table></div><p style="margin-top:10px">Vždy se zeptej: <mark>co to slovo v té větě znamená?</mark></p></div>`}`
+   :`<div class="boxes">${t.vyklad.map(b=>`<div class="bub ${b[2]}"><h3>${esc(b[0])}</h3><p>${b[1]}</p></div>`).join('')}</div>`;
+  }else if(sec==='cviceni'){
+    body=`<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-l="1">${lab1}</button><button role="tab" aria-selected="false" data-l="2">${lab2}</button></div>
+    <div class="picker" id="picker" aria-label="Vyber cvičení"></div>
+    <p class="task" id="task"></p>
+    <div class="sheet" id="ex"></div>
+    <div class="bar"><button class="btn" id="check" type="button">Zkontrolovat</button><button class="btn ghost" id="reset" type="button">Zkusit znovu</button><span class="score" id="score" aria-live="polite"></span><a id="thispdf" class="btn ghost" style="text-decoration:none;display:none" target="_blank" rel="noopener">PDF tohoto cvičení</a></div>
+    <div class="fb" id="fb"></div>`;
+  }else if(sec==='pdf'){
+    body=S?`<div class="dl" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">${Object.keys(t.sets).map(Number).map(l=>`<div class="panel" style="margin:0"><h3 style="margin-top:0">${l===1?'Úroveň 1 – základní':'Úroveň 2 – pokročilá'}</h3>${groups(t.sets[l]).map(([g,arr])=>`${g?`<h4 class="grp">${esc(g)}</h4>`:''}<ul class="pdflist">${arr.map(([s,i,j])=>`<li><a href="${s.pdf}" target="_blank" rel="noopener">${esc(setLabel(s,j))}</a></li>`).join('')}</ul>`).join('')}</div>`).join('')}</div><p class="note">Každé cvičení má ${(n=>t.korektura?n+' chyb k opravě':n+' míst k doplnění')(t.sets['1'][0].seqs.flat().filter(x=>x[0]==='g'||x[0]==='k').length)}, kontrola je na druhé straně. Všechny listy najdeš i <a href="${t.pdffolder}" target="_blank" rel="noopener">ve složce na Disku</a>.</p>`:`<div class="dl"><a href="${t.pdf[0]}" target="_blank" rel="noopener"><span class="ic">PDF</span><div><b>Úroveň 1 – základní</b><span>${t.n1} úloh · zadání a na další straně kontrola</span></div></a>
+    <a href="${t.pdf[1]}" target="_blank" rel="noopener"><span class="ic">PDF</span><div><b>Úroveň 2 – pokročilá</b><span>${t.n2} úloh · zadání a na další straně kontrola</span></div></a></div>
+    <p class="note">Otevře se na Google Disku – tam ho stáhneš nebo vytiskneš. Pokud si chceš list vyplnit, vytiskni jen první stranu.</p>`;
+  }else if(sec==='online'){
+    body=`<div class="links">${t.online.map(l=>`<a href="${l[0]}" target="_blank" rel="noopener"><span class="ic" style="background:var(--teal)">↗</span><div><b>${esc(l[1])}</b><span>${esc(l[2])}</span></div></a>`).join('')}</div>`;
+  }else if(sec==='videa'){
+    body=`<div class="links">${t.videos.map(l=>`<a href="${l[0]}" target="_blank" rel="noopener"><span class="ic" style="background:#e02b2b">▶</span><div><b>${esc(l[1])}</b><span>${esc(l[2])}</span></div></a>`).join('')}</div>`;
+  }
+  const idx=DATA.findIndex(x=>x.code===c),nx=DATA[idx+1];
+  const SN=k=>SECS.find(x=>x[0]===k)[1];
+  const tip={vyklad:[[`#${c}-cviceni`,'Hned si to vyzkoušej','Procvičování s kontrolou a rozborem chyb.']],
+    cviceni:[[`#${c}-vyklad`,'Nejsi si jistý/á?','Připomeň si pravidla ve výkladu.'],[`#${c}-pdf`,'Radši na papír?','Každé cvičení je i jako PDF ke stažení.']],
+    pdf:[[`#${c}-cviceni`,'Radši online?','Stejná cvičení s okamžitou kontrolou.']],
+    online:[[`#${c}-cviceni`,'Zkontroluj se tady','Naše cvičení ukážou, na co se zaměřit.']],
+    videa:[[`#${c}-cviceni`,'Po videu procvičuj','Ověř si, že tomu rozumíš.']]}[sec]||[];
+  if(NMIX&&sec!=='cviceni')tip.push([`#${c}-mix`,'Smíšená cvičení',`${NMIX} cvičení, kde se všechno míchá dohromady.`]);
+  if(c!=='PRA-10')tip.push(['#PRA-10-cviceni','Souhrnné opakování','PRA-10 Oprava textu – hledej chyby ze všech témat.']);
+  if(nx)tip.push([`#${nx.code}`,'Další téma',`${nx.code} ${nx.title}`]);else tip.push(['#pravopis','Vybrat další téma','Přehled všech témat pravopisu.']);
+  const side=`<aside class="side"><h3>V tomto tématu</h3><nav class="sidenav">${CARDS.filter(k=>k[0]!==sec).map(k=>`<a class="bub ${k[1]}${k[0]==='cviceni'?' has-rec':''}" href="#${c}-${k[0]}">${k[0]==='cviceni'?REC:''}<b>${SN(k[0])}</b><small>${k[2]}</small></a>`).join('')}</nav><h3>Doporučujeme</h3><nav class="sidenav tips">${tip.map(x=>`<a href="${x[0]}"><b>${esc(x[1])}</b><small>${esc(x[2])}</small></a>`).join('')}</nav></aside>`;
+  return hero+back+`<div class="split"><section class="part" id="s-${sec}">${body}</section>${side}</div>`+`<p style="margin:10px 0 0"><a class="btn ghost" style="text-decoration:none" href="#${c}">← Zpět na úvodní stránku</a></p>`;
+}
+function renderEx(){
+  const ex=document.getElementById('ex');if(!ex)return;
+  const pk=document.getElementById('picker'),pb=document.getElementById('thispdf');
+  if(cur.sets){pk.style.display='';pk.innerHTML=groups(cur.sets[level]).map(([g,arr])=>`${g?`<span class="grp">${esc(g)}</span>`:''}${arr.map(([s,i,j])=>`<button type="button" data-set="${i}" aria-pressed="${i===setIdx}" class="${DONE[cur.code+level+'-'+i]?'done':''}">${esc(setLabel(s,j))}${DONE[cur.code+level+'-'+i]?' ✓':''}</button>`).join('')}`).join('');pb.style.display='';pb.href=cur.sets[level][setIdx].pdf;}
+  else{pk.style.display='none';pb.style.display='none';}
+  ex.innerHTML=exHTML(cur,level);
+  document.getElementById('fb').innerHTML='';document.getElementById('score').textContent='';
+  document.getElementById('task').textContent=(cur.sets&&cur.sets[level][setIdx].task)||(level===1?cur.task1:cur.task2);
+}
+const RES={};
+const TOPIC_OF_SKILL10=['PRA-01','PRA-02','PRA-03','PRA-04','PRA-05','PRA-06','PRA-07','PRA-08','PRA-09'];
+function groups(a){const out=[];a.forEach((s,i)=>{const g=s.grp||'';if(!out.length||out[out.length-1][0]!==g)out.push([g,[]]);const arr=out[out.length-1][1];arr.push([s,i,arr.length])});return out}
+function setLabel(s,j){return s.plain?s.name:(j+1)+'. '+s.name}
+function skillName(i){return cur.sets['1'][i].name}
+function tally(items){const m={};items.forEach(([v,ok])=>(v.c||[]).forEach(c=>{m[c]=m[c]||{ok:0,tot:0};m[c].tot++;if(ok)m[c].ok++}));return m}
+function goSet(l,i){level=l;setIdx=i;document.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.l===String(l)));renderEx();document.getElementById('s-cviceni').scrollIntoView({behavior:'smooth'})}
+function recBtns(c){
+  const st=cur.sets['1'][c],same=level===1&&setIdx===c;
+  let h=same?`<button class="btn" type="button" data-go="1-${c}">Zkusit toto cvičení znovu</button>`:`<button class="btn" type="button" data-go="1-${c}">Procvičit: ${esc(st.name)}</button>`;
+  h+=`<a class="btn ghost" href="${st.pdf}" target="_blank" rel="noopener">PDF: ${esc(st.name)}</a>`;
+  if(cur.code==='PRA-10'){const tc=TOPIC_OF_SKILL10[c],tt=T(tc);h+=`<a class="btn ghost" href="#${tc}-cviceni">Téma ${tc} ${esc(tt.title)}</a>`}
+  else if(same)h+=`<a class="btn ghost" href="#${cur.code}-vyklad">Přečíst výklad</a>`;
+  return h;
+}
+function nextStep(){
+  const n=cur.sets[level].length;
+  if(setIdx+1<n)return `<button class="btn" type="button" data-go="${level}-${setIdx+1}">Další cvičení: ${esc(cur.sets[level][setIdx+1].name)}</button>`;
+  if(level===1)return `<button class="btn" type="button" data-go="2-0">Přejít na úroveň 2</button>`;
+  return `<a class="btn" href="#pravopis">Vybrat další téma</a>`;
+}
+function rozbor(items,summary){
+  if(!cur.sets)return '';
+  const m=tally(items),keys=Object.keys(m).map(Number);
+  RES[cur.code+'|'+level+'|'+setIdx]=items.map(([v,ok])=>[v.c||[],ok]);
+  if(!keys.length)return '';
+  keys.sort((x,y)=>(m[x].ok/m[x].tot)-(m[y].ok/m[y].tot)||(m[y].tot-m[y].ok)-(m[x].tot-m[x].ok));
+  const weak=keys.filter(c=>m[c].ok<m[c].tot).sort((x,y)=>(m[y].tot-m[y].ok)-(m[x].tot-m[x].ok)||(m[x].ok/m[x].tot)-(m[y].ok/m[y].tot));
+  const good=keys.filter(c=>m[c].ok===m[c].tot);
+  let h=`<div class="panel rozbor"><h3>Rozbor cvičení</h3>`;
+  h+=`<ul class="skills">${keys.map(c=>{const r=m[c].ok/m[c].tot;return `<li class="${r===1?'':r<0.5?'bad':'mid'}"><b>${esc(skillName(c))}</b><span class="meter" role="img" aria-label="${m[c].ok} z ${m[c].tot} správně"><i style="width:${Math.round(r*100)}%"></i></span><span class="n">${m[c].ok}/${m[c].tot}</span></li>`}).join('')}</ul>`;
+  if(weak.length){
+    const top=weak.slice(0,2);
+    h=h.replace('<h3>Rozbor cvičení</h3>',`<h3>Rozbor cvičení</h3><div class="focus"><div class="focus-h">Na tohle se zaměř</div><ol>${top.map(c=>{const n=m[c].tot-m[c].ok;return `<li><b>${esc(skillName(c))}</b> <span class="focus-n">${n} ${n===1?'chyba':n<5?'chyby':'chyb'} z ${m[c].tot}</span><div class="recs">${recBtns(c)}</div></li>`}).join('')}</ol></div><h4>Jak ti to šlo v jednotlivých oblastech</h4>`);
+    if(good.length)h+=`<p class="verdict"><b>Daří se ti:</b> ${good.map(c=>esc(skillName(c))).join(', ')}.</p>`;
+  }else{
+    h+=`<p class="verdict"><b>Bez chyby ve všech oblastech.</b> Pokračuj dál.</p><div class="recs">${nextStep()}</div>`;
+  }
+  // souhrn za celé téma od otevření stránky
+  const all=[];Object.keys(RES).filter(k=>k.startsWith(cur.code+'|')).forEach(k=>RES[k].forEach(([c,ok])=>all.push([{c},ok])));
+  const nEx=Object.keys(RES).filter(k=>k.startsWith(cur.code+'|')).length;
+  if(nEx>1){const M=tally(all);const w=Object.keys(M).map(Number).filter(c=>M[c].ok<M[c].tot).sort((x,y)=>(M[y].tot-M[y].ok)-(M[x].tot-M[x].ok));
+    h+=`<h4>Za všech ${nEx} cvičení, která jsi teď v tomto tématu zkontroloval/a</h4><p>${w.length?'Nejvíc chyb celkem: '+w.slice(0,3).map(c=>`<b>${esc(skillName(c))}</b> (${M[c].tot-M[c].ok} z ${M[c].tot})`).join(', ')+'.':'Zatím všechno bez chyby.'}</p>`}
+  return h+`<p class="note" style="margin:10px 0 0">Výsledky se nikam neukládají a po zavření stránky zmizí.</p></div>`;
+}
+function evalBanner(ok,tot,extra){
+  const p=tot?ok/tot:0,pc=Math.round(p*100);
+  const L=p===1?['g','Výborně! Všechno správně.','Tohle máš zvládnuté. Pokračuj dalším cvičením nebo si zkus těžší úroveň.']
+   :p>=.85?['g','Skvělá práce!','Chyb je jen pár. Podívej se níž, kde přesně jsi chyboval/a, ať se to příště nestane.']
+   :p>=.7?['y','Dobrý základ, ale ještě procvičuj.','Většinu máš dobře. Zaměř se na oblasti v rámečku níže a zkus to znovu.']
+   :p>=.5?['o','Tohle ještě chce trénink.','Chyb je víc. Než půjdeš dál, zopakuj si pravidla a procvič oblasti, které ti nejdou.']
+   :['r','Tohle zatím nesedí.','Vrať se k výkladu, projdi si pravidla a pak začni lehčím cvičením. Zvládneš to!'];
+  const vy=cur&&cur.code&&/^PRA/.test(cur.code)&&L[0]!=='g'?`<a class="btn ghost" href="#${cur.code}-vyklad">Zopakovat výklad</a>`:'';
+  return `<div class="evalb ev-${L[0]}" role="status"><div class="ev-score"><b>${pc} %</b><small>${ok} z ${tot}</small></div><div class="ev-txt"><h3>${L[1]}</h3><p>${L[2]}${extra?' '+extra:''}</p>${vy?`<div class="recs">${vy}</div>`:''}</div></div>`;
+}
+const CER=__CER__;
+let cerIdx=0;const CER_DONE={};
+const CER_LETTERS='ABCD';
+function cerPage(){
+  crumbs.innerHTML='› <a href="#pravopis">Pravopis</a> › <a href="#pravopis-prijimacky">Přijímací zkoušky</a>';cur=null;
+  return `<div class="hero" style="background:#e8344e"><div class="pow" aria-hidden="true">JAKO<br>CERMAT</div><h1>Přijímací zkoušky – pravopis</h1><p>Pravopisné úlohy ve stejné podobě jako v jednotné přijímací zkoušce: vyber větu s chybou, vyber větu bez chyby, rozhodni ANO/NE a oprav text. Po kontrole uvidíš, na co se zaměřit.</p></div>
+  <div class="cer-types">
+    <div><b>Vyber větu s chybou</b><small>Tři věty jsou správně, jedna má chybu.</small></div>
+    <div><b>Vyber větu bez chyby</b><small>Pozor, tady má chybu většina vět.</small></div>
+    <div><b>ANO, nebo NE?</b><small>U každé věty rozhodni, jestli je správně.</small></div>
+    <div><b>Oprava textu</b><small>V textu najdi čtyři chybná slova.</small></div>
+  </div>
+  <section class="part" id="s-cer"><div class="picker" id="cer-picker" aria-label="Vyber sadu"></div>
+  <p class="task" id="cer-task"></p><div id="cer-ex"></div>
+  <div class="bar"><button class="btn" id="cer-check" type="button">Zkontrolovat</button><button class="btn ghost" id="cer-reset" type="button">Zkusit znovu</button><span class="score" id="cer-score" aria-live="polite"></span></div>
+  <div class="fb" id="cer-fb"></div></section>
+  <p style="margin:10px 0 0"><a class="btn ghost" style="text-decoration:none" href="#pravopis">← Zpět na Pravopis</a></p>`;
+}
+function cerRender(){
+  const pk=document.getElementById('cer-picker');if(!pk)return;
+  let last='';pk.innerHTML=CER.map((s,i)=>{const g=s.grp!==last?`<span class="grp">${esc(s.grp)}</span>`:'';last=s.grp;return g+`<button type="button" data-cer="${i}" aria-pressed="${i===cerIdx}" class="${CER_DONE[i]?'done':''}">${esc(s.name)}${CER_DONE[i]?' ✓':''}</button>`}).join('');
+  const st=CER[cerIdx];
+  document.getElementById('cer-task').textContent=st.grp==='Cvičné testy'?'Cvičný test má šest úloh různých typů, stejně jako v přijímací zkoušce. Odpověz na všechny a pak dej Zkontrolovat.':'Odpověz na všechny úlohy a pak dej Zkontrolovat.';
+  document.getElementById('cer-ex').innerHTML=st.items.map((it,n)=>{
+    let body='';
+    if(it.type==='ch'||it.type==='ok')body=`<div class="cer-opts" role="radiogroup" aria-label="Úloha ${n+1}">${it.o.map((o,j)=>`<button type="button" role="radio" aria-checked="false" data-q="${n}" data-o="${j}"><span class="L">${CER_LETTERS[j]}</span><span class="t">${esc(o.t)}</span></button>`).join('')}</div>`;
+    else if(it.type==='an')body=`<table class="cer-an"><thead><tr><th></th><th>Věta</th><th>ANO</th><th>NE</th></tr></thead><tbody>${it.s.map((s,j)=>`<tr data-q="${n}" data-s="${j}"><td class="num">${n+1}.${j+1}</td><td class="t">${esc(s.t)}</td><td><button type="button" aria-pressed="false" data-v="1" aria-label="${n+1}.${j+1} ANO">A</button></td><td><button type="button" aria-pressed="false" data-v="0" aria-label="${n+1}.${j+1} NE">N</button></td></tr>`).join('')}</tbody></table>`;
+    else body=`<p class="cer-text" data-q="${n}">${it.toks.map((k,j)=>k===' '?' ':`<span class="cw" tabindex="0" role="button" aria-pressed="false" data-j="${j}"${k.e!=null?` data-e="${k.e}"`:''}>${esc(k.t)}</span>`).join('')}</p>`;
+    return `<div class="cer-item"><h3><span class="qn">${n+1}</span>${esc(it.q)}</h3>${body}<div class="cer-why" hidden></div></div>`}).join('');
+  document.getElementById('cer-fb').innerHTML='';document.getElementById('cer-score').textContent='';
+}
+const NAME=c=>{const x=T(c);return x?x.title:c};
+function cerCheck(){
+  const st=CER[cerIdx],items=[];let ok=0,tot=0,unans=0;const fb=document.getElementById('cer-fb');
+  const boxes=[...document.querySelectorAll('#cer-ex .cer-item')];
+  st.items.forEach((it,n)=>{const box=boxes[n],why=box.querySelector('.cer-why');let wh='';
+    if(it.type==='ch'||it.type==='ok'){
+      const bs=[...box.querySelectorAll('[data-o]')],sel=bs.findIndex(b=>b.getAttribute('aria-checked')==='true');
+      tot++;if(sel<0)unans++;const right=sel===it.a;if(right)ok++;
+      bs.forEach((b,j)=>{b.classList.remove('good','bad');if(j===it.a)b.classList.add('good');else if(j===sel)b.classList.add('bad')});
+      if(it.type==='ch'){const e=it.o[it.a];items.push([{c:[e.code]},right]);wh=`${right?'Správně.':'Chyba je ve větě '+CER_LETTERS[it.a]+'.'} <s>${esc(e.w[0])}</s> → <b>${esc(e.w[1])}</b>: ${esc(e.why)}`}
+      else{it.o.forEach((o,j)=>{if(o.fix)items.push([{c:[o.code]},right||j!==sel])});
+        wh=`${right?'Správně.':'Bez chyby je věta '+CER_LETTERS[it.a]+'.'} Chyby v ostatních: `+it.o.map((o,j)=>o.fix?`${CER_LETTERS[j]} <s>${esc(o.w[0])}</s> → <b>${esc(o.w[1])}</b> (${esc(o.why)})`:'').filter(Boolean).join('; ')}
+    }else if(it.type==='an'){
+      const rows=[...box.querySelectorAll('tr[data-s]')];const lines=[];
+      it.s.forEach((s,j)=>{tot++;const p=rows[j].querySelector('[aria-pressed=true]');if(!p)unans++;const v=p?p.dataset.v==='1':null,right=v===s.ok;if(right)ok++;
+        rows[j].classList.remove('good','bad');rows[j].classList.add(right?'good':'bad');items.push([{c:[s.code]},right]);
+        if(!s.ok)lines.push(`${n+1}.${j+1} NE: <s>${esc(s.w[0])}</s> → <b>${esc(s.w[1])}</b> (${esc(s.why)})`)});
+      wh=lines.length?'Chybné věty: '+lines.join('; '):'Všechny věty jsou správně.';
+    }else{
+      const ws=[...box.querySelectorAll('.cw')];let fals=0;
+      ws.forEach(w=>{w.classList.remove('hit','miss','false');const on=w.getAttribute('aria-pressed')==='true';
+        if(w.dataset.e!=null){const e=it.errs[+w.dataset.e];tot++;if(on){ok++;w.classList.add('hit')}else w.classList.add('miss');items.push([{c:[e.code]},on])}
+        else if(on){fals++;w.classList.add('false')}});
+      if(!ws.some(w=>w.getAttribute('aria-pressed')==='true'))unans++;
+      wh=it.errs.map(e=>`<s>${esc(e.w)}</s> → <b>${esc(e.fix)}</b> (${esc(e.why)})`).join('; ')+(fals?`. Oranžově označená slova jsou ve skutečnosti správně (${fals}×).`:'');
+    }
+    why.innerHTML=wh;why.hidden=false;});
+  if(ok===0&&unans>=st.items.length){document.getElementById('cer-score').textContent='Nejdřív odpověz na úlohy.';boxes.forEach(b=>b.querySelector('.cer-why').hidden=true);return}
+  document.getElementById('cer-score').textContent=`Body: ${ok} z ${tot}`+(unans?` · ${unans}× bez odpovědi`:'');
+  CER_DONE[cerIdx]=1;const pb=document.querySelector(`#cer-picker [data-cer="${cerIdx}"]`);if(pb&&!pb.classList.contains('done')){pb.classList.add('done');pb.textContent+=' ✓'}
+  // rozbor podle témat
+  const m={};items.forEach(([v,r])=>v.c.forEach(c=>{m[c]=m[c]||{ok:0,tot:0};m[c].tot++;if(r)m[c].ok++}));
+  const keys=Object.keys(m).sort();const weak=keys.filter(c=>m[c].ok<m[c].tot).sort((x,y)=>(m[y].tot-m[y].ok)-(m[x].tot-m[x].ok));
+  let h=`<div class="panel rozbor"><h3>Rozbor podle témat</h3>`;
+  if(weak.length)h+=`<div class="focus"><div class="focus-h">Na tohle se zaměř</div><ol>${weak.slice(0,3).map(c=>{const n=m[c].tot-m[c].ok;return `<li><b>${esc(NAME(c))}</b> <span class="focus-n">${n} ${n===1?'chyba':n<5?'chyby':'chyb'} z ${m[c].tot}</span><div class="recs"><a class="btn" href="#${c}-cviceni">Procvičit téma ${c}</a><a class="btn ghost" href="#${c}-vyklad">Přečíst výklad</a></div></li>`}).join('')}</ol></div><h4>Jak ti to šlo v jednotlivých tématech</h4>`;
+  h+=`<ul class="skills">${keys.map(c=>{const r=m[c].ok/m[c].tot;return `<li class="${r===1?'':r<0.5?'bad':'mid'}"><b>${c} ${esc(NAME(c))}</b><span class="meter" role="img" aria-label="${m[c].ok} z ${m[c].tot} správně"><i style="width:${Math.round(r*100)}%"></i></span><span class="n">${m[c].ok}/${m[c].tot}</span></li>`}).join('')}</ul>`;
+  if(!weak.length)h+=`<p class="verdict"><b>Bez chyby ve všech tématech.</b> ${cerIdx+1<CER.length?`<button class="btn" type="button" data-cer="${cerIdx+1}">Další sada: ${esc(CER[cerIdx+1].name)}</button>`:''}</p>`;
+  h+=`<p class="note" style="margin:10px 0 0">U každé úlohy je teď vysvětlení. Výsledky se nikam neukládají.</p></div>`;
+  fb.innerHTML=evalBanner(ok,tot,'')+h;fb.scrollIntoView({behavior:'smooth',block:'start'});
+}
+app.addEventListener('click',e=>{
+  const ps=e.target.closest('[data-cer]');if(ps){cerIdx=+ps.dataset.cer;cerRender();document.getElementById('s-cer').scrollIntoView({behavior:'smooth'});return}
+  const o=e.target.closest('.cer-opts [data-o]');if(o){o.parentElement.querySelectorAll('[data-o]').forEach(b=>{b.setAttribute('aria-checked',b===o);b.classList.remove('good','bad')});return}
+  const a=e.target.closest('.cer-an button');if(a){const tr=a.closest('tr');tr.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===a));tr.classList.remove('good','bad');return}
+  const w=e.target.closest('.cw');if(w){w.setAttribute('aria-pressed',w.getAttribute('aria-pressed')!=='true');w.classList.remove('hit','miss','false');return}
+  if(e.target.id==='cer-check')cerCheck();
+  if(e.target.id==='cer-reset'){cerRender()}
+});
+app.addEventListener('keydown',e=>{const w=e.target.closest&&e.target.closest('.cw');if(w&&(e.key==='Enter'||e.key===' ')){e.preventDefault();w.click()}});
+function check(){
+  const fb=document.getElementById('fb');
+  if(cur.korektura){
+    const ws=[...document.querySelectorAll('#ex .w')];let hit=0,tot=0,fals=0;const miss=[];
+    const items=[];
+    ws.forEach(w=>{w.classList.remove('hit','miss','false');w.querySelector('.fix')?.remove();
+      const k=w.dataset.k,on=w.classList.contains('on');
+      if(k){tot++;const v=KEY[k];items.push([v,on]);w.insertAdjacentHTML('beforeend',`<span class="fix">→ ${esc(v.r)}</span>`);if(on){hit++;w.classList.add('hit')}else{w.classList.add('miss');miss.push(v)}}
+      else if(on){fals++;w.classList.add('false')}});
+    document.getElementById('score').textContent=`Našel/našla jsi ${hit} z ${tot} chyb`+(fals?` · ${fals}× označeno zbytečně`:'');
+    if(cur.sets){DONE[cur.code+level+'-'+setIdx]=1;const b=document.querySelector(`#picker [data-set="${setIdx}"]`);if(b&&!b.classList.contains('done')){b.classList.add('done');b.textContent+=' ✓'}}
+    fb.innerHTML=evalBanner(hit,tot,fals?`Pozor, ${fals}× jsi označil/a slovo, které je správně.`:'')+rozbor(items)+`<div class="panel">${miss.length?`<h3>Tyhle chyby ti utekly</h3><ul>${miss.map(v=>`<li><s>${esc(v.w)}</s> → <b>${esc(v.r)}</b>: ${esc(v.why)}</li>`).join('')}</ul>`:'<h3>Bomba! Všechny chyby nalezeny.</h3>'}${fals?'<p>Oranžově přeškrtnutá slova jsou ve skutečnosti správně.</p>':''}</div>`;
+    return;
+  }
+  const gaps=[...document.querySelectorAll('#ex .gap')];let ok=0,trick=0,trickOk=0;const bad=[],items=[];
+  const empty=gaps.filter(g=>!g.querySelector('[aria-pressed=true]')).length;
+  if(empty===gaps.length){document.getElementById('score').textContent='Nejdřív vyber odpovědi.';fb.innerHTML='';return;}
+  gaps.forEach(g=>{const k=KEY[g.dataset.id],sel=g.querySelector('[aria-pressed=true]');
+    g.classList.remove('right','wrong');g.querySelector('sup')?.remove();
+    const right=sel&&sel.dataset.v===k.a;g.classList.add(right?'right':'wrong');
+    g.querySelector('.ok').textContent=right?'':'→ '+lab(k.a);
+    if(right)ok++;else bad.push(k);items.push([k,right]);
+    if(k.ch){trick++;if(right)trickOk++;g.insertAdjacentHTML('beforeend','<sup title="chyták">!</sup>')}});
+  document.getElementById('score').textContent=`Správně ${ok} z ${gaps.length}`+(empty?` · ${empty}× nevyplněno`:'');
+  if(cur.sets){DONE[cur.code+level+'-'+setIdx]=1;const b=document.querySelector(`#picker [data-set="${setIdx}"]`);if(b&&!b.classList.contains('done')){b.classList.add('done');b.textContent+=' ✓'}}
+  fb.innerHTML=evalBanner(ok,gaps.length,trick?`Chytáky: ${trickOk} z ${trick}.`:'')+rozbor(items)+`<div class="panel">${bad.length?`<h3>Co si zopakovat</h3><ul>${bad.map(k=>`<li>Správně <b>${esc(lab(k.a))}</b>: ${esc(k.r)}${k.ch?' <span class="ch">CHYTÁK!</span>':''}</li>`).join('')}</ul>`:'<h3>Bomba! Všechno správně!</h3>'}<p>Chytáky: zvládl/a jsi ${trickOk} z ${trick}. Červený vykřičník označuje záludné místo.</p></div>`;
+}
+function route(){
+  const h=decodeURIComponent((location.hash||'#home').slice(1));
+  if(h==='pravopis')app.innerHTML=pravopis();
+  else if(h==='prijimacky'){location.hash='pravopis-prijimacky';return;}
+  else if(h==='pravopis-prijimacky'){app.innerHTML=cerPage();cerRender();}
+  else if(T(h))app.innerHTML=topic(h);
+  else if(/^PRA-\d\d-(vyklad|cviceni|pdf|online|videa|mix)$/.test(h)&&T(h.slice(0,6))){
+    const c=h.slice(0,6),sec=h.slice(7);
+    if(sec==='videa'&&!T(c).videos.length){location.hash=c;return;}
+    app.innerHTML=topic(c,sec==='mix'?'cviceni':sec);
+    if(sec==='mix'){level=1;setIdx=Math.max(0,T(c).sets['1'].findIndex(x=>x.plain));document.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.l==='1'));}
+    if(sec==='cviceni'||sec==='mix')renderEx();
+  }
+  else if(AREAS.some(a=>a.id===h))app.innerHTML=soon(h);
+  else app.innerHTML=home();
+  window.scrollTo(0,0);
+}
+app.addEventListener('click',e=>{
+  const b=e.target.closest('.gap button');
+  if(b){const g=b.parentElement;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));g.classList.remove('right','wrong');g.querySelector('.ok').textContent='';return;}
+  const w=e.target.closest('.w');if(w){w.classList.toggle('on');return;}
+  const ps=e.target.closest('#picker [data-set]');
+  if(ps){setIdx=+ps.dataset.set;renderEx();return;}
+  const t=e.target.closest('[role=tab]');
+  if(t){level=+t.dataset.l;setIdx=0;document.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x===t));renderEx();return;}
+  const j=e.target.closest('.jump a');
+  if(j){e.preventDefault();document.getElementById('s-'+j.dataset.s).scrollIntoView();return;}
+  const go=e.target.closest('[data-go]');
+  if(go){const [l,i]=go.dataset.go.split('-').map(Number);goSet(l,i);return;}
+  const jv=e.target.closest('[data-jump]');
+  if(jv){document.getElementById('s-'+jv.dataset.jump).scrollIntoView({behavior:'smooth'});return;}
+  if(e.target.id==='check')check();
+  if(e.target.id==='reset')renderEx();
+});
+app.addEventListener('keydown',e=>{const w=e.target.closest('.w');if(w&&(e.key==='Enter'||e.key===' ')){e.preventDefault();w.classList.toggle('on')}});
+window.__t={key:()=>KEY,state:()=>[level,setIdx]};
+window.addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>

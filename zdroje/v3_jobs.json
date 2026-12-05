@@ -1,0 +1,362 @@
+[
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_pis01.pdf",
+"title": "PRA-01 Úroveň 1 – Po B.pdf",
+"key": "PRA-01|pis|0",
+"ch": 5
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_pis02.pdf",
+"title": "PRA-01 Úroveň 1 – Po L.pdf",
+"key": "PRA-01|pis|1",
+"ch": 5
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_pis03.pdf",
+"title": "PRA-01 Úroveň 1 – Po M.pdf",
+"key": "PRA-01|pis|2",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_pis04.pdf",
+"title": "PRA-01 Úroveň 1 – Po P.pdf",
+"key": "PRA-01|pis|3",
+"ch": 5
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_pis05.pdf",
+"title": "PRA-01 Úroveň 1 – Po S.pdf",
+"key": "PRA-01|pis|4",
+"ch": 4
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_pis06.pdf",
+"title": "PRA-01 Úroveň 1 – Po V.pdf",
+"key": "PRA-01|pis|5",
+"ch": 9
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_pis07.pdf",
+"title": "PRA-01 Úroveň 1 – Po Z a F.pdf",
+"key": "PRA-01|pis|6",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixz01.pdf",
+"title": "PRA-01 Úroveň 1 – Mix 1.pdf",
+"key": "PRA-01|mixz|0",
+"ch": 1
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixz02.pdf",
+"title": "PRA-01 Úroveň 1 – Mix 2.pdf",
+"key": "PRA-01|mixz|1",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixz03.pdf",
+"title": "PRA-01 Úroveň 1 – Mix 3.pdf",
+"key": "PRA-01|mixz|2",
+"ch": 1
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixz04.pdf",
+"title": "PRA-01 Úroveň 1 – Mix 4.pdf",
+"key": "PRA-01|mixz|3",
+"ch": 1
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixz05.pdf",
+"title": "PRA-01 Úroveň 1 – Mix 5.pdf",
+"key": "PRA-01|mixz|4",
+"ch": 1
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixz06.pdf",
+"title": "PRA-01 Úroveň 1 – Mix 6.pdf",
+"key": "PRA-01|mixz|5",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixz07.pdf",
+"title": "PRA-01 Úroveň 1 – Mix 7.pdf",
+"key": "PRA-01|mixz|6",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixz08.pdf",
+"title": "PRA-01 Úroveň 1 – Mix 8.pdf",
+"key": "PRA-01|mixz|7",
+"ch": 1
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixz09.pdf",
+"title": "PRA-01 Úroveň 1 – Mix 9.pdf",
+"key": "PRA-01|mixz|8",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixz10.pdf",
+"title": "PRA-01 Úroveň 1 – Mix 10.pdf",
+"key": "PRA-01|mixz|9",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_txt01.pdf",
+"title": "PRA-01 Úroveň 2 – Středověký trh.pdf",
+"key": "PRA-01|txt|0",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_txt02.pdf",
+"title": "PRA-01 Úroveň 2 – Mlýn u řeky.pdf",
+"key": "PRA-01|txt|1",
+"ch": 5
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_txt03.pdf",
+"title": "PRA-01 Úroveň 2 – Na pastvě.pdf",
+"key": "PRA-01|txt|2",
+"ch": 2
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_txt04.pdf",
+"title": "PRA-01 Úroveň 2 – V jeskyni.pdf",
+"key": "PRA-01|txt|3",
+"ch": 3
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_txt05.pdf",
+"title": "PRA-01 Úroveň 2 – Babiččina zahrádka.pdf",
+"key": "PRA-01|txt|4",
+"ch": 2
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_txt06.pdf",
+"title": "PRA-01 Úroveň 2 – Zamrzlý rybník.pdf",
+"key": "PRA-01|txt|5",
+"ch": 3
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_txt07.pdf",
+"title": "PRA-01 Úroveň 2 – Hrad v obležení.pdf",
+"key": "PRA-01|txt|6",
+"ch": 8
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_txt08.pdf",
+"title": "PRA-01 Úroveň 2 – Výlet na kole.pdf",
+"key": "PRA-01|txt|7",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_txt09.pdf",
+"title": "PRA-01 Úroveň 2 – Hodina přírodopisu.pdf",
+"key": "PRA-01|txt|8",
+"ch": 2
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_txt10.pdf",
+"title": "PRA-01 Úroveň 2 – Stěhování.pdf",
+"key": "PRA-01|txt|9",
+"ch": 1
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixp01.pdf",
+"title": "PRA-01 Úroveň 2 – Mix 1.pdf",
+"key": "PRA-01|mixp|0",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixp02.pdf",
+"title": "PRA-01 Úroveň 2 – Mix 2.pdf",
+"key": "PRA-01|mixp|1",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixp03.pdf",
+"title": "PRA-01 Úroveň 2 – Mix 3.pdf",
+"key": "PRA-01|mixp|2",
+"ch": 7
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixp04.pdf",
+"title": "PRA-01 Úroveň 2 – Mix 4.pdf",
+"key": "PRA-01|mixp|3",
+"ch": 7
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixp05.pdf",
+"title": "PRA-01 Úroveň 2 – Mix 5.pdf",
+"key": "PRA-01|mixp|4",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixp06.pdf",
+"title": "PRA-01 Úroveň 2 – Mix 6.pdf",
+"key": "PRA-01|mixp|5",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixp07.pdf",
+"title": "PRA-01 Úroveň 2 – Mix 7.pdf",
+"key": "PRA-01|mixp|6",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixp08.pdf",
+"title": "PRA-01 Úroveň 2 – Mix 8.pdf",
+"key": "PRA-01|mixp|7",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixp09.pdf",
+"title": "PRA-01 Úroveň 2 – Mix 9.pdf",
+"key": "PRA-01|mixp|8",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-01_mixp10.pdf",
+"title": "PRA-01 Úroveň 2 – Mix 10.pdf",
+"key": "PRA-01|mixp|9",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_rod01.pdf",
+"title": "PRA-02 Úroveň 1 – Rod mužský.pdf",
+"key": "PRA-02|rod|0",
+"ch": 4
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_rod02.pdf",
+"title": "PRA-02 Úroveň 1 – Rod ženský.pdf",
+"key": "PRA-02|rod|1",
+"ch": 6
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_rod03.pdf",
+"title": "PRA-02 Úroveň 1 – Rod střední.pdf",
+"key": "PRA-02|rod|2",
+"ch": 2
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixz01.pdf",
+"title": "PRA-02 Úroveň 1 – Mix 1.pdf",
+"key": "PRA-02|mixz|0",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixz02.pdf",
+"title": "PRA-02 Úroveň 1 – Mix 2.pdf",
+"key": "PRA-02|mixz|1",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixz03.pdf",
+"title": "PRA-02 Úroveň 1 – Mix 3.pdf",
+"key": "PRA-02|mixz|2",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixz04.pdf",
+"title": "PRA-02 Úroveň 1 – Mix 4.pdf",
+"key": "PRA-02|mixz|3",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixz05.pdf",
+"title": "PRA-02 Úroveň 1 – Mix 5.pdf",
+"key": "PRA-02|mixz|4",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixz06.pdf",
+"title": "PRA-02 Úroveň 1 – Mix 6.pdf",
+"key": "PRA-02|mixz|5",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixz07.pdf",
+"title": "PRA-02 Úroveň 1 – Mix 7.pdf",
+"key": "PRA-02|mixz|6",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixz08.pdf",
+"title": "PRA-02 Úroveň 1 – Mix 8.pdf",
+"key": "PRA-02|mixz|7",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixz09.pdf",
+"title": "PRA-02 Úroveň 1 – Mix 9.pdf",
+"key": "PRA-02|mixz|8",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixz10.pdf",
+"title": "PRA-02 Úroveň 1 – Mix 10.pdf",
+"key": "PRA-02|mixz|9",
+"ch": 0
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixp01.pdf",
+"title": "PRA-02 Úroveň 2 – Mix 1.pdf",
+"key": "PRA-02|mixp|0",
+"ch": 15
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixp02.pdf",
+"title": "PRA-02 Úroveň 2 – Mix 2.pdf",
+"key": "PRA-02|mixp|1",
+"ch": 13
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixp03.pdf",
+"title": "PRA-02 Úroveň 2 – Mix 3.pdf",
+"key": "PRA-02|mixp|2",
+"ch": 12
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixp04.pdf",
+"title": "PRA-02 Úroveň 2 – Mix 4.pdf",
+"key": "PRA-02|mixp|3",
+"ch": 14
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixp05.pdf",
+"title": "PRA-02 Úroveň 2 – Mix 5.pdf",
+"key": "PRA-02|mixp|4",
+"ch": 15
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixp06.pdf",
+"title": "PRA-02 Úroveň 2 – Mix 6.pdf",
+"key": "PRA-02|mixp|5",
+"ch": 10
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixp07.pdf",
+"title": "PRA-02 Úroveň 2 – Mix 7.pdf",
+"key": "PRA-02|mixp|6",
+"ch": 12
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixp08.pdf",
+"title": "PRA-02 Úroveň 2 – Mix 8.pdf",
+"key": "PRA-02|mixp|7",
+"ch": 10
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixp09.pdf",
+"title": "PRA-02 Úroveň 2 – Mix 9.pdf",
+"key": "PRA-02|mixp|8",
+"ch": 11
+},
+{
+"fn": "/home/claude/src/zdroje/pdfsets/PRA-02_mixp10.pdf",
+"title": "PRA-02 Úroveň 2 – Mix 10.pdf",
+"key": "PRA-02|mixp|9",
+"ch": 14
+}
+]
